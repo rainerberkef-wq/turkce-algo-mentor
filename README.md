@@ -1,19 +1,15 @@
-# Türkçe Algoritma ve Kodlama Mentor Platformu
+# Türkçe Algo Mentor
 
-Algoritma ve temel programlama komutlarını Türkçe, sade ve adım adım öğrenmek isteyen lise/ortaokul öğrencileri için açık kaynaklı eğitim platformu.
-
-## Proje Ne İşe Yarar?
--Temel algoritmaları ve veri yapılarını günlük hayattan örneklerle anlatır.
--Açıklamalı Python kodları ve pratik alıştırmalar Sunar.
-
-## Kimler İçin?
--Kodlamaya yeni başlayan veya algoritma mantığını oturtmak isteyen öğrenciler.
+Temel algoritmaları Python ile sade ve anlaşılır örnekler üzerinden açıklayan açık eğitim deposu.
 
 ## Konular
--01-Doğrusal Arama(Linear Search)
--02-İkili Arama(Binary Search)
--03-Kabarcık Sıralama(Bubble Sort)
 
-## Durum ve İstatistikler
--Başlangıç Tarihi: Aralık 2026
--Pilot Test / Öğrenci geri bildirimi: Henüz başlamadı
+1. **Doğrusal Arama (Linear Search)** — `konular/01-dogrusal-arama/` (`arama.py`, `aciklama.md`)
+2. **İkili Arama (Binary Search)** — `konular/02-ikili-arama/` (`arama.py`, `aciklama.md`)
+3. **Kabarcık Sıralaması (Bubble Sort)** — `konular/03-kabarcik-siralama/` (`siralama.py`, `aciklama.md`)
+4. **Seçmeli Sıralama (Selection Sort)** — `konular/04-secmeli-siralama/` (`siralama.py`, `aciklama.md`)
+5. **Araya Sokma Sıralaması (Insertion Sort)** — `konular/05-araya-sokma-siralamasi/` (`siralama.py`, `aciklama.md`)
+
+## Modül Yapısı
+
+Her konu klasöründe algoritmanın Python uygulamasını içeren kod dosyası (`arama.py` veya `siralama.py`) ve çalışma mantığını anlatan bir `aciklama.md` dosyası bulunur.
